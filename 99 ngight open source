@@ -530,7 +530,7 @@ local Window = WindUI:CreateWindow({
     Theme = "Dark",
     SideBarWidth = 200,
     ScrollBarEnabled = true,
-    AutoScale = false
+    AutoScale = false,
     
 
     Tag = {
